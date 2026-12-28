@@ -1,0 +1,6 @@
+Record ID,Title,Subject,Institution,Journal,Publisher,Country,Author,URLS,ArticleType,RetractionDate,RetractionDOI,RetractionPubMedID,OriginalPaperDate,OriginalPaperDOI,OriginalPaperPubMedID,RetractionNature,Reason,Paywalled,Notes,
+100,"Fictional paper, example 100",,,,,,,,,1/16/2024 0:00,10.99999/notice.100,990000100,1/8/2020 0:00,10.99999/demo.a,101,Correction,,,Entirely synthetic example.,
+101,"Fictional paper, example 101",,,,,,,,,1/16/2024 0:00,10.99999/notice.101,990000101,1/8/2020 0:00,10.99999/demo.b,102,Retraction,,,Entirely synthetic example.,
+102,"Fictional paper, example 102",,,,,,,,,1/16/2024 0:00,10.99999/notice.102,990000102,1/8/2020 0:00,10.99999/demo.c,103,Retraction,,,Entirely synthetic example.,
+110,"Fictional paper, example 110",,,,,,,,,1/16/2024 0:00,10.99999/notice.110,990000110,1/8/2020 0:00,10.99999/demo.u,111,Expression of concern,,,Entirely synthetic example.,
+104,"Fictional paper, example 104",,,,,,,,,1/16/2024 0:00,10.99999/notice.104,990000104,1/8/2020 0:00,10.99999/demo.d,104,Expression of concern,,,Entirely synthetic example.,

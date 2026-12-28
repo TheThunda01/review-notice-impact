@@ -1,0 +1,13 @@
+report_id,study_id,doi,pmid
+R01,S1, https://DOI.org/10.99999/DEMO.A ,101
+R02,S1,doi:10.99999/demo.b,102
+R03,S2,10.99999/demo.c,103
+R04,S3,10.99999/demo.d,104
+R05,S4,unavailable,105
+R06,S5,10.99999/notice.100,0
+R07,S6,,Unavailable
+R08,S7,10.99999/shared,
+R09,S8,10.99999/shared,0
+=R10,S9,10.99999/demo.x,110
+R11,S10,10.99999/demo.u,111
+R12,S11,10.99999/demo.z,112

@@ -1,0 +1,44 @@
+{
+  "format_version": 1,
+  "notice_changes": {
+    "changed": 0,
+    "disappeared": 0,
+    "new": 1,
+    "unchanged": 1
+  },
+  "notice_linkage": {
+    "ambiguous": 0,
+    "conflict": 0,
+    "matched": 1,
+    "missing_original_id": 0,
+    "no_local_match": 1
+  },
+  "report_status": {
+    "ambiguous": 0,
+    "conflict": 0,
+    "matched": 1,
+    "missing_id": 0,
+    "no_matching_notice": 0,
+    "source_unavailable": 0
+  },
+  "review": {
+    "decisions": 1,
+    "extractions": 2,
+    "notice_records": 1,
+    "reports_including_candidates": 1,
+    "tasks": 2
+  },
+  "source_dates": {
+    "earlier": "2026-01-31",
+    "later": "2026-02-28"
+  },
+  "status": "compared",
+  "synthetic": true,
+  "trace_actions": {
+    "check_notice": 2,
+    "reference_only": 0,
+    "resolve_disappearance": 0,
+    "resolve_identifiers": 0
+  },
+  "unavailable": []
+}

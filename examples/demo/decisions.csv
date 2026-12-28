@@ -1,0 +1,7 @@
+decision_id,extraction_id,disposition
+D1,E1,Retain
+D2,E2,Defer
+D3,E2,Check again
+D4,E4,Retain
+D5,E6,+Pending
+D6,E8,Retain

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+examples/**/*.csv -text
+examples/**/manifest.json text eol=lf
+examples/expected-*/* -text

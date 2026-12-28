@@ -1,0 +1,52 @@
+{
+  "changes": {
+    "changed": 0,
+    "disappeared": 0,
+    "new": 54,
+    "unchanged": 74926
+  },
+  "new_records": {
+    "before_earlier_snapshot": 54,
+    "dated_later_snapshot": 0,
+    "earliest_notice_date": "2016-06-01",
+    "latest_notice_date": "2026-07-16",
+    "stated_years": {
+      "2016": 1,
+      "2020": 31,
+      "2026": 22
+    },
+    "types": {
+      "Retraction": 54
+    },
+    "with_original_doi": 54,
+    "with_original_pmid": 17
+  },
+  "snapshots": {
+    "earlier": {
+      "bytes": 69175376,
+      "git_commit": "067a3c4832d22af35b7700c5eea60499e6df102d",
+      "original_identifiers": {
+        "both": 34345,
+        "doi_only": 34625,
+        "neither": 5198,
+        "pmid_only": 758
+      },
+      "records": 74926,
+      "sha256": "24701a3c4db51a9d4c60b482af56f90f5bb24da1f2b123a5f66371f8ccdf19ed",
+      "source_date": "2026-12-23"
+    },
+    "later": {
+      "bytes": 69224835,
+      "git_commit": "fd02de51641b7a45082217e496bbc7122b53c9c9",
+      "original_identifiers": {
+        "both": 34362,
+        "doi_only": 34662,
+        "neither": 5198,
+        "pmid_only": 758
+      },
+      "records": 74980,
+      "sha256": "5c84931f842b092594bd87b3125cc96f8df8bb2be53ce82d02340b53cc62bdd5",
+      "source_date": "2026-12-24"
+    }
+  }
+}

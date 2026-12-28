@@ -1,0 +1,3 @@
+﻿"trace_id","action","linkage","basis","change","record_id","earlier_type","later_type","notice_date","first_observed","notice_doi","notice_pmid","report_id","study_id","level","extraction_id","field","decision_id","prior_disposition"
+"92981a260e1b71a41559ed1a31a56473a04e3c14e1ccf2c54df737ff2a2b1687","check_notice","matched","doi","new","502","","Correction","2024-01-16","2026-02-28","10.99999/notice.502","990000502","DEMO-01","","decision","A1","Setting","ET-0b9564e637035c1896dd2d728b2fa300fe6a29e79db51be0f85a3f300288e909","Defer"
+"985d8448e75be4e09af9b7f4459ccec5f50e925ec12589d9ff72d6a632dff09d","check_notice","matched","doi","new","502","","Correction","2024-01-16","2026-02-28","10.99999/notice.502","990000502","DEMO-01","","extraction","A2","Year","",""

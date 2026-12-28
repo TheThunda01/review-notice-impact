@@ -1,0 +1,17 @@
+{
+  "format_version": 1,
+  "index_format": "generic",
+  "snapshots": {
+    "earlier": {
+      "rows": 5,
+      "sha256": "9899bcfec40aed4953b779c3d2431d41df718cc1cca234862d848578333cb535",
+      "source_date": "2026-01-31"
+    },
+    "later": {
+      "rows": 13,
+      "sha256": "080c099b3a9583b3fc7cfcb8ef6f1d4cd39fd6f68b4922609490a518267d1689",
+      "source_date": "2026-02-28"
+    }
+  },
+  "synthetic": true
+}

@@ -1,0 +1,9 @@
+extraction_id,report_id,field
+E1,R01,Setting
+E2,R01,Sample size
+E3,R02,Follow-up
+E4,R03,Outcome
+E5,R05,Recruitment
+E6,=R10,@Duration
+E7,R07,Year
+E8,R12,Study design

@@ -1,0 +1,17 @@
+{
+  "format_version": 1,
+  "index_format": "evidencetrail",
+  "snapshots": {
+    "earlier": {
+      "rows": 1,
+      "sha256": "d459468c9f8964a8d1038cbff401dd144b65121230e4e158da7a77054126d636",
+      "source_date": "2026-01-31"
+    },
+    "later": {
+      "rows": 2,
+      "sha256": "1cc09b087f1247ffa09a46b3a0ccf6b638d854280760f5c4788ed42d52b31e33",
+      "source_date": "2026-02-28"
+    }
+  },
+  "synthetic": true
+}
